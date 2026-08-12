@@ -6,8 +6,8 @@ test('Jones automation exercise', async ({ page }) => {
   await page.waitForTimeout(1000);
 
   // 2. Fill the form fields
-  await page.fill('input[name="name"]', 'Evyatar Hen');
-  await page.fill('input[name="email"]', 'evyatar037@gmail.com');
+  await page.fill('input[name="name"]', 'Evyatar H');
+  await page.fill('input[name="email"]', 'evyatar@gmail.com');
   await page.fill('input[name="phone"]', '0501234567');
   await page.fill('input[name="company"]', 'Test Company');
   await page.fill('input[name="website"]', 'https://example.com');
